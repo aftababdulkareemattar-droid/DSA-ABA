@@ -6,11 +6,11 @@
 Department of Computer Science and Engineering, III Semester
 | Sl. No. | Name | USN |
 |---------|------|-----|
-| 1 | Jeevitha K M | 4BD25CS066 |
-| 2 | Krupa H K | 4BD25CS078 |
-| 3 | Jyothirmayi V J | 4BZ25CS069 |
-| 4 | M S Suryanarayana | 4BZ25CS086 |
-| 5 | Mahendra Reddy | 4BZ25CS087 |
+| 1 | Aditya S Janvekar| 4BD25CS006 |
+| 2 | Ajay T | 4BD25CS007 |
+| 3 | Abhishek M D | 4BZ25CS003 |
+| 4 | Aditya L B | 4BZ25CS007 |
+| 5 | Aftab A Attar | 4BZ25CS010 |
 
 ## About
 
